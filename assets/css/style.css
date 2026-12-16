@@ -245,7 +245,7 @@ p { margin: 0; }
 .route__stop--sleep b { color: var(--teal); }
 
 .route__legs {
-  display: grid; grid-template-columns: repeat(5, 1fr);
+  display: grid; grid-template-columns: repeat(6, 1fr);
   gap: 8px; margin-top: 10px;
 }
 .route__leg {
@@ -641,7 +641,7 @@ p { margin: 0; }
   .day__grid { grid-template-columns: 1fr; }
   .foot__grid { grid-template-columns: 1fr; }
   .route__line { flex-wrap: wrap; }
-  .route__stop { flex: 1 1 33%; border-bottom: 1px solid var(--line-soft); }
+  .route__stop { flex: 1 1 25%; border-bottom: 1px solid var(--line-soft); }
   .route__legs { grid-template-columns: repeat(2, 1fr); }
   .mask-grid { grid-template-columns: 1fr; }
 }
