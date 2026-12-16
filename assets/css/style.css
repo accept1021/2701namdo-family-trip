@@ -463,6 +463,12 @@ p { margin: 0; }
   background: var(--pine-soft); border-radius: 6px; padding: 2px 7px;
 }
 .place__hours--shut { color: var(--accent-deep); background: var(--accent-soft); }
+.place__star {
+  font-size: .74rem; font-weight: 800; color: var(--gold);
+  background: var(--gold-soft); border-radius: 6px; padding: 1px 6px;
+  flex: 0 0 auto; white-space: nowrap;
+}
+.place__star i { font-style: normal; }
 .place__links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
 .place__links a {
   font-size: .72rem; font-weight: 650;
@@ -474,6 +480,21 @@ p { margin: 0; }
 .place__links a.l-naver { color: #03a94d; border-color: #cfe9db; }
 .place__links a.l-kakao { color: #7a5c00; border-color: #efe0b8; background: #fffdf4; }
 .place__links a.l-google { color: #2a5fb0; border-color: #d5e2f5; background: #f8fbff; }
+.place__links a.l-blog { color: #1e7a45; border-color: #cfe9d8; background: #f7fdf9; }
+
+/* 참고 후기 모음 */
+
+.refs { display: grid; gap: 7px; margin-top: 2px; }
+.refs a {
+  display: block; padding: 9px 12px;
+  border: 1px solid var(--line); border-radius: 9px;
+  background: #fff; color: var(--ink);
+  font-size: .82rem; font-weight: 650; text-decoration: none;
+  transition: border-color .15s ease, background .15s ease;
+}
+.refs a:hover { border-color: #cbbfae; background: #fffdf8; }
+.refs a span { display: block; font-size: .74rem; font-weight: 600; color: var(--ink-faint); }
+.refs__note { font-size: .78rem; color: var(--ink-soft); margin-top: 8px; }
 
 .maps { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
 
